@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleExecutable</key>
+    <string>PhotoExplorer</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.local.photoexplorer</string>
+    <key>CFBundleName</key>
+    <string>Photo Explorer</string>
+    <key>CFBundleDisplayName</key>
+    <string>Photo Explorer</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSPrincipalClass</key>
+    <string>NSApplication</string>
+    <key>NSDesktopFolderUsageDescription</key>
+    <string>Photo Explorer scans your Desktop for image files to index.</string>
+    <key>NSDocumentsFolderUsageDescription</key>
+    <string>Photo Explorer scans your Documents folder for image files to index.</string>
+    <key>NSDownloadsFolderUsageDescription</key>
+    <string>Photo Explorer scans your Downloads folder for image files to index.</string>
+    <key>NSRemovableVolumesUsageDescription</key>
+    <string>Photo Explorer can scan removable volumes for image files.</string>
+</dict>
+</plist>
